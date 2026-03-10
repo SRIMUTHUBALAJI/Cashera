@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up - CashEra</title>
+    <link rel="stylesheet" href="signup.css">
+</head>
+<body>
+<div class="form-card">
+    <h2>Create Account</h2>
+    <form>
+        <label>Username</label>
+        <input type="text" required>
+        <label>Email</label>
+        <input type="email" required>
+        <label>New Password</label>
+        <input type="password" required>
+        <label>Confirm Password</label>
+        <input type="password" required>
+        <div class="social-login">
+            <button type="button" class="google-btn" onclick="googleLogin()">
+    <img src="https://img.icons8.com/color/16/google-logo.png">Continue with Google
+</button>
+
+<button type="button" class="microsoft-btn" onclick="microsoftLogin()">
+    <img src="https://img.icons8.com/color/16/microsoft.png">Continue with Microsoft
+</button>
+        </div>
+        <button type="submit">Create Account</button>
+        <p class="switch-auth"> Already have an account?<a href="login.html">Log in</a></p>
+    </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

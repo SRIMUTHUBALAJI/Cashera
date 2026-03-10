@@ -1,0 +1,130 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:#f5f7f6;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.form-card{
+    background:white;
+    width:380px;
+    padding:35px;
+    border-radius:14px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+.form-card h2{
+    margin-bottom:20px;
+    text-align:center;
+    color:#1f2937;
+}
+
+label{
+    display:block;
+    margin-bottom:6px;
+    font-weight:600;
+    color:#374151;
+}
+
+input{
+    width:100%;
+    padding:12px;
+    margin:8px 0 18px;
+    border-radius:8px;
+    border:1px solid #d1d5db;
+}
+
+input:focus{
+    border-color:#2f855a;
+    outline:none;
+    box-shadow:0 0 0 3px rgba(47,133,90,0.15);
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#2f855a;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#276749;
+}
+
+.small-link{
+    color:#2f855a;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.small-link:hover{
+    text-decoration:underline;
+}
+
+.social-login{
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+    margin-top:15px;
+    padding-bottom:10px;
+}
+
+.social-login button{
+    padding:10px;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    font-weight:500;
+}
+
+.google-btn{
+    background:#2F2F2F;
+    color:white;
+}
+
+.google-btn:hover{
+    background:#1f1f1f;
+}
+
+.microsoft-btn{
+    background:#2F2F2F;
+    color:white;
+}
+
+.microsoft-btn:hover{
+    background:#1f1f1f;
+}
+
+.switch-auth{
+    text-align:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.switch-auth a{
+    color:#2f855a;
+    text-decoration:none;
+    font-weight:600;
+    margin-left:4px;
+}
+
+.switch-auth a:hover{
+    text-decoration:underline;
+}
